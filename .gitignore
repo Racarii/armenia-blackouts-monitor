@@ -1,0 +1,27 @@
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+psswdrt.txt
+*.key
+*.pem
+
+# Состояние, блокировки и логи
+state.json
+state.json.tmp
+monitor.log
+cron.log
+cron.err.log
+monitor.lock
+*.log
+
+# Python и временные файлы
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Прочее локальное
+*.jpg
+*.jpeg
+*.png
